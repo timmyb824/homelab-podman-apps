@@ -1,7 +1,7 @@
 ---
 services:
   adguardhome-sync:
-    image: docker.io/linuxserver/adguardhome-sync:0.10.1
+    image: docker.io/linuxserver/adguardhome-sync:0.10.2
     container_name: adguardhome-sync
     environment:
       - PUID=1000
