@@ -40,6 +40,7 @@ Secret files must be SOPS-encrypted before committing — the hook in `.sops-req
 ### Directory Structure
 
 - `gitops/` — Active apps managed by the deploy agent
+  - Apps live directly in `gitops/<app>/`. Only use a host-named subfolder (e.g. `gitops/hp-laptop-ubuntu/<app>/`) when the same service is deployed on multiple servers.
 - `gitops-archive/` — Inactive/retired apps kept for reference
 - `deploy/` — Deploy agent script and systemd unit files
 - `podman/` — Podman system configuration (registries, port permissions)
