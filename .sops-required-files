@@ -2,3 +2,4 @@ gitops/pricebuddy-app/.app.env
 gitops/project-nomad/nomad-admin/.app.env
 gitops/project-nomad/mysql/.app.env
 gitops/dumpstation/.app.env
+gitops/adguardhome-exporter/.app.env

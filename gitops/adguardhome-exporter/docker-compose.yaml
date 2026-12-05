@@ -1,0 +1,13 @@
+---
+services:
+  adguardhome-exporter:
+    image: ghcr.io/henrywhitaker3/adguard-exporter:v1.2.3
+    container_name: adguardhome-exporter
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      ADGUARD_SERVERS: ${ADGUARD_SERVERS}
+      ADGUARD_USERNAMES: ${ADGUARD_USERNAMES}
+      ADGUARD_PASSWORDS: ${ADGUARD_PASSWORDS}
+      INTERVAL: 30s
+      BIND_ADDR: ":9617"
