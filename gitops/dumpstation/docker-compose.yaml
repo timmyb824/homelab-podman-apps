@@ -1,7 +1,7 @@
 ---
 services:
   dumpstation:
-    image: ghcr.io/monzim/dumpstation:2.0.0
+    image: registry.local.timmybtech.com/dumpstation:2.0.0
     container_name: dumpstation
     restart: unless-stopped
     environment:
