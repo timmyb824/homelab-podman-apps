@@ -1,0 +1,6 @@
+services:
+  kafka-exporter:
+    image: docker.io/danielqsj/kafka-exporter:v1.12.0
+    command: ["--kafka.server=kafka.local.timmybtech.com:443"]
+    ports:
+      - 9308:9308
