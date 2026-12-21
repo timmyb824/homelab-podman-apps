@@ -30,7 +30,6 @@ gitops/nightingale/etc-nightingale
 gitops/project-nomad/storage/
 gitops/project-nomad/db/
 gitops/project-nomad/cache/
-gitops/hp-laptop-ubuntu/prometheus/prometheus.yaml
 
 # gitops-archive
 gitops-archive/netdata/hp-laptop-ubuntu/netdataconfig/*
